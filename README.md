@@ -5,10 +5,14 @@ Overview
 -Fraud Detection in Banking Transactions is a project focused on developing a system that can detect fraudulent activities within banking transactions. The system utilizes machine learning techniques to analyze transaction data, PyQt5 for a user-friendly graphical interface, and SQLite for efficient data storage and retrieval.
 
 Technologies used
--Python
--Machine Learning (Scikit-Learn, PandasNumpy, matplotlib, pickle, and Random Forest )
--PyQt5
--SQLite
+
+ -Python
+ 
+ -Machine Learning (Scikit-Learn, PandasNumpy, matplotlib, and Random Forest )
+ 
+ -PyQt5
+ 
+ -SQLite
 
 FEATURES
 - Fraud detection using Machine Learning
@@ -25,10 +29,13 @@ FEATURES
  Project Components 
  BankNH.db
  - This file contains the Tables of the user data and their transactions
+   
  MainLogin.py
 - This .py file contains the GUI of Main login page where a user has to input his username and password to login or register as a new user.
+  
  MainProfile.py
 - This .py file contains the main dashboard containing different buttons for different actions.
+  
 banking_app_ml.ipynb
 - This notebook contains the machine learning model on which the dataset is trained to predict whether the transaction is fraud or not.
 
