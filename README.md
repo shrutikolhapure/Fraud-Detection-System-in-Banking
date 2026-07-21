@@ -41,22 +41,5 @@ This is a simulation of a simple banking Desktop Application using Python for th
 ## banking_app_ml.ipynb
 - This notebook contains the machine learning model on which the dataset is trained to predict whether the transaction is fraud or not.
 
-# Installation
-
-Clone this repo to an environment/folder on your machine and install dependencies after all installation has been done, Rund the `Mainwelcom.py` file
-
-> python mainwelcom.py
-
-### Do not forget to connect to mysql using your own details
 
 
-___
-
-# Conclusion
-
-This is a free app to be used by anyone.
-___
-
-THANKS FOR USING
-
-___
